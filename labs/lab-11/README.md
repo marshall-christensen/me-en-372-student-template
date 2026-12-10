@@ -32,7 +32,8 @@ Each screenshot is the Outline, the tree on the left of the Mechanical window, w
 
 ## 1. Gear pair: the Outline, set up
 
-(add screenshot)
+<img width="271" height="533" alt="image" src="https://github.com/user-attachments/assets/7131ce68-b0b3-48ce-acc9-5d859cee6091" />
+
 
 ## 2. Slider-crank: the Outline, set up
 
